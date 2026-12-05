@@ -259,6 +259,36 @@ blockquote {
   padding-bottom: 0rem;
 }
 
+.about-more-toggle {
+  margin-top: -0.25rem;
+  margin-bottom: 1.5rem;
+}
+.about-more-toggle button.btn {
+  color: var(--global-text-color);
+  background-color: transparent;
+  border: 1px solid var(--global-text-color);
+  margin-left: 0;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  text-transform: none;
+  font-size: 0.875rem;
+}
+.about-more-toggle button.btn span {
+  color: inherit;
+}
+.about-more-toggle button.btn:hover {
+  color: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+}
+.about-more-toggle button.btn[aria-expanded="false"] .when-expanded {
+  display: none;
+}
+.about-more-toggle button.btn[aria-expanded="true"] .when-collapsed {
+  display: none;
+}
+
 .news .more-news {
   margin-top: 0.75rem;
   margin-bottom: 1.5rem;
@@ -266,6 +296,7 @@ blockquote {
 .news .more-news a.btn {
   color: var(--global-text-color);
   border: 1px solid var(--global-text-color);
+  margin-left: 0;
   padding-left: 1rem;
   padding-right: 1rem;
   padding-top: 0.25rem;
