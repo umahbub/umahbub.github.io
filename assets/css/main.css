@@ -259,6 +259,26 @@ blockquote {
   padding-bottom: 0rem;
 }
 
+.news .more-news {
+  margin-top: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.news .more-news a.btn {
+  color: var(--global-text-color);
+  border: 1px solid var(--global-text-color);
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  text-transform: none;
+  font-size: 0.875rem;
+}
+.news .more-news a.btn:hover {
+  color: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+  text-decoration: none;
+}
+
 .social {
   text-align: left;
 }
